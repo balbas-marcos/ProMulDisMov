@@ -1,0 +1,8 @@
+com.example.unidad2.app-pngs-0 C:\android\AndroidStudioProjects\ProMulDisMov\UT2_PY_Clase_M\app\build\generated\res\pngs\debug
+com.example.unidad2.app-updated_navigation_xml-1 C:\android\AndroidStudioProjects\ProMulDisMov\UT2_PY_Clase_M\app\build\generated\updated_navigation_xml\debug
+com.example.unidad2.app-packageDebugResources-2 C:\android\AndroidStudioProjects\ProMulDisMov\UT2_PY_Clase_M\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.unidad2.app-packageDebugResources-3 C:\android\AndroidStudioProjects\ProMulDisMov\UT2_PY_Clase_M\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.unidad2.app-debug-4 C:\android\AndroidStudioProjects\ProMulDisMov\UT2_PY_Clase_M\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.unidad2.app-debug-5 C:\android\AndroidStudioProjects\ProMulDisMov\UT2_PY_Clase_M\app\src\debug\res
+com.example.unidad2.app-main-6 C:\android\AndroidStudioProjects\ProMulDisMov\UT2_PY_Clase_M\app\src\main\res
+gradleHome-0 D:\Users\Alumno Mañana\.gradle
